@@ -1,4 +1,4 @@
-**flex_container_function**
+***flex_container_function***
 
 flex_container_function($display: flex, $direction: row, $flex_wrap: wrap, $align_items: center, $justify_content: center, $gap: 0px)
 
@@ -7,7 +7,7 @@ flex_container_function($display: flex, $direction: row, $flex_wrap: wrap, $alig
   @include mixins.flex_container_function($direction: column, $gap: 10px);
 }
 
-**respond_to**
+***respond_to***
 
 respond_to($width, $type: 'min')
 
