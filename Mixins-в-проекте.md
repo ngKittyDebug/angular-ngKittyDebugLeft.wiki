@@ -16,7 +16,7 @@ flex_container_function($display: flex, $direction: row, $flex_wrap: wrap, $alig
 }
 ```
 
-***respond_to - миксина для меди запроса***
+***respond_to - миксина для медиа запроса***
 
 respond_to($width, $type: 'min')
 
